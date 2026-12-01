@@ -199,7 +199,7 @@ aliases:
 </style>
 
 <div id="vgr-award">
-<p class="award-cv"><a href="/img/Papers/CV_GonzalezRostani.pdf">View my CV</a></p>
+<p class="award-cv"><a href="/img/Papers/CV_GonzalezRostani.pdf">For the full list view my CV</a></p>
 <div class="award-filters" hidden>
 <strong id="award-filter-label">Browse by research area</strong>
 <div class="award-filter-options" role="group" aria-labelledby="award-filter-label"><button type="button" value="" aria-pressed="true">All</button></div>
