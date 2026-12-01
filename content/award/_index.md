@@ -1,5 +1,6 @@
 ---
 title: Awards and Grants
+subtitle: I’m grateful to the institutions that have recognized my work and supported my research on technology, labor, and politics. Below are selected grants and awards, with links to the projects behind them.
 layout: docs  # Do not modify.
 url: /award/
 aliases:
@@ -7,16 +8,39 @@ aliases:
 ---
 
 <style>
-/* Academic renders the page title just above the Markdown content. */
-.universal-wrapper:has(+ .universal-wrapper #vgr-award) > h1 {
-  margin: 0 auto 26px;
+/* The Academic theme places the title and subtitle in the same header. */
+.universal-wrapper:has(+ .universal-wrapper #vgr-award) {
+  width: calc(100% - 2rem);
+  max-width: calc(1000px - 2rem);
+  margin: 1rem auto 26px;
   padding: 28px 18px;
-  max-width: 1100px;
+  padding-top: 28px !important; /* Override the theme's pt-3 utility. */
   border-radius: 18px;
   background: linear-gradient(135deg, #667eea, #764ba2);
-  color: white;
   text-align: center;
+  color: #fff;
+}
+.universal-wrapper:has(+ .universal-wrapper #vgr-award) > h1 {
+  margin: 0 0 10px;
+  color: inherit;
   font: 700 2.1em/1.25 'Montserrat', sans-serif;
+}
+.universal-wrapper:has(+ .universal-wrapper #vgr-award) > .page-subtitle {
+  max-width: 980px;
+  margin: 0 auto;
+  color: inherit;
+  font: 400 1.05em/1.6 'Roboto', sans-serif;
+  opacity: .95;
+}
+@media (max-width: 700px) {
+  .universal-wrapper:has(+ .universal-wrapper #vgr-award) {
+    padding-top: 26px !important;
+    padding-bottom: 26px;
+  }
+  .universal-wrapper:has(+ .universal-wrapper #vgr-award) > h1 { font-size: 1.85em; }
+}
+@media print {
+  .universal-wrapper:has(+ .universal-wrapper #vgr-award) { background: none; color: #000; }
 }
 #vgr-award {
   --ink: #1f2937;
@@ -52,7 +76,7 @@ aliases:
 #vgr-award h2 { font-size: 1.45em; }
 #vgr-award h3 { font-size: 1.15em; }
 #vgr-award p { margin: 0; }
-#vgr-award .award-intro { max-width: 72ch; margin: 0 0 24px; }
+#vgr-award .award-cv { margin: 0 0 24px; }
 #vgr-award [hidden] { display: none !important; }
 #vgr-award .award-filters {
   margin: 0 0 22px;
@@ -175,7 +199,7 @@ aliases:
 </style>
 
 <div id="vgr-award">
-<p class="award-intro">I’m grateful to the institutions that have recognized my work and supported my research on technology, labor, and politics. Below are selected grants and awards, with links to the projects behind them. For the full list, see <a href="https://gonzalez-rostani.com/img/Papers/CV_GonzalezRostani.pdf">my CV</a>.</p>
+<p class="award-cv"><a href="/img/Papers/CV_GonzalezRostani.pdf">View my CV</a></p>
 <div class="award-filters" hidden>
 <strong id="award-filter-label">Browse by research area</strong>
 <div class="award-filter-options" role="group" aria-labelledby="award-filter-label"><button type="button" value="" aria-pressed="true">All</button></div>
@@ -218,7 +242,7 @@ aliases:
 <article class="award-card award-grant" aria-labelledby="openai-title">
 <div class="award-logo"><img src="/img/awards/openai.svg" alt="" title="OpenAI wordmark, owned by OpenAI"></div>
 <div>
-<div class="award-top"><p class="award-meta">OpenAI · Economic Research Exchange Fellow</p><span class="award-figure">$115,000</span></div>
+<div class="award-top"><p class="award-meta">OpenAI · <a href="https://openai.com/economic-research-collaborators/">Economic Research Exchange</a> Fellow</p><span class="award-figure">$115,000</span></div>
 <h3 id="openai-title">Collective Bargaining, Business AI Use, and Worker Adjustment under Generative AI</h3>
 <div class="vgr-tags" role="group" aria-label="Research areas"><span>🤖 AI &amp; work</span></div>
 <details>
