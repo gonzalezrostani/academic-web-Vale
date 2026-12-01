@@ -25,8 +25,8 @@
 
 
 [[main]]
-    name = "CV"
-    url = "cv/"
+    name = "Awards and Grants"
+    url = "award/"
     weight = 50
 
 
