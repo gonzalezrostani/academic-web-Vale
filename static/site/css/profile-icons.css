@@ -1,0 +1,71 @@
+/* Offline subsets of Font Awesome Free 5.12.0-1 and Academicons 1.8.6, SIL OFL 1.1. Sources, original credits and license in profile-LICENSES.txt. */
+@font-face { font-family: "VGRProfileSolid"; src: url(data:font/woff;base64,d09GRgABAAAAAAUYAAwAAAAAB1QBSsCDAAAAAAAAAAAAAAAAAAAAAAAAAABHREVGAAAFBAAAABQAAAAUAA8AA09TLzIAAAGQAAAATwAAAGBEYl4/Y21hcAAAAegAAAAqAAAANAAM8TNnYXNwAAAE/AAAAAgAAAAI//8AA2dseWYAAAIcAAAApQAAAKa+p78LaGVhZAAAARwAAAA2AAAANiOGXVBoaGVhAAABVAAAABwAAAAkA8IBwmhtdHgAAAHgAAAABgAAAAYCAAAAbG9jYQAAAhQAAAAGAAAABgBTAABtYXhwAAABcAAAAB4AAAAgAEYAPm5hbWUAAALEAAACIQAABIGU4vs0cG9zdAAABOgAAAATAAAAIP/eABkAAQAAAUrAg3Nh+AxfDzz1AAsCAAAAAADZ6QW9AAAAAOc1VpMAAAAAAgABgAAAAAgAAgAAAAAAAHicY2BkYGA88P8AAwMTAwgASUYGVMAIAEu3Aoh4nGNgZGBgYGKwBmIGMIuBgZEBJOYA5jMAAAhgAIUAAHicY2Bh/MncwsDKwMDow5jGwMDgDqW/MkgytDAwMDGwMjPAgQCCyRCQ5prC0PDhwYcHjAf+H2DQYzzDEAIUZgTJMVoxLgVSCgyMAJvrDzcAAgAAAAAAAAB4nGNgYGBiYGBgBmIRIMkIplkYFIA0CxAC+R8e/P8PIfkVwfIMAHRCCCwAAAAAAAAAUwAAeJwdiksKwjAUAPOS2GdsDKVNGqRBaQvVlWB/ggtvIShu3HgFQUHwKB6oKw/jUrTOcmYIJT8ogQeZkQ0h0MbGaC9Ps6Jp6tbGdsqrcsvXLWZLmhfzv67Sst/Qw0xReDN0+nPSDll6pVbFZiTCIJQBu7yGViVwq4XT8NROrO6QKAvAOO+0c7rjjE72NBRjb4BSSLY7+8IcFiijPkcSi6MR/he1ohUiAAAAeJyNks1u2kAUhY8NSZRETZNUSZQuqlk1IBXzVysVuwgJVClSEYmibB0YwIrxWLYTxHN02ado36DrvkM3fZEeD0NjUP+wYL57595z5o4B8MoKYWHxecnvgi08Z7RgG1soGy7k8sUcb6CEmuFNnODW8A7eQBneZf6T4f1c70FO/xCn+GL4CC/wzfAxHb7T3SpuM3qLH4Ytnv/EsI09yzVcyOWLOd5Az2ob3oRjfTS8g1vrq+FdOPap4Wdo2F3De3hnzw3v5zQPcr6HrP9s+Aiv7eU5j7FT2G6raB7740kqSoOy6KgwFRczmaipvOn2e7Ea+YG8UoE/7MvxQ+DFzWbNOXcbopQvFY8yTnwVtoTr1BtOrVIvr3VXTPv1RIqZvDtLxFQlqYhUlGWFP1ChSGQqvHAoUqWCez91JmkaJa1qdUQnb2HkDNR0xdgVnVhKoT1+s6HzaPN1R5gjho8xJkgh+NcY8AULdLgX6swFZpBIGE+53qCLPnrsURixL2DuihyQh9yRVHpg5LGiyacGB+dw0dDaf1IVeORvzNjXFS1mXHbW2edQo0Iq/8O7suZ+zYky5cznDmfUFvRSXDP/SM++rBVUGGhnwX2pKzxGQ64p85nHPWtSnia7p5S9CU9Z5TMyM3krEzlab8rzvcclVT6wQ2r9pzu41K5ZNtEnreuJ1/WV6Vz6BCtdDrMxp67+5W5d7RqTs+jpxv6v41f9TxH/wykAAAB4nGNgZgCD/7cZJBmwAAAuHwH3AAAAAAH//wACAAEAAAAMAAAAAAAAAAEAAQABAAI=) format("woff"); font-display: block; font-weight: normal; font-style: normal; }
+.vgr-profile-links .vgr-profile-solid { font-family: "VGRProfileSolid"; }
+@font-face { font-family: "VGRProfileBrands"; src: url(data:font/woff;base64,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) format("woff"); font-display: block; font-weight: normal; font-style: normal; }
+.vgr-profile-links .vgr-profile-brands { font-family: "VGRProfileBrands"; }
+@font-face { font-family: "VGRProfileAcademic"; src: url(data:font/woff;base64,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) format("woff"); font-display: block; font-weight: normal; font-style: normal; }
+.vgr-profile-links .vgr-profile-academic { font-family: "VGRProfileAcademic"; }
+
+.vgr-profile-links {
+  display: flex;
+  flex-flow: row wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 10px;
+  row-gap: 6px;
+  list-style: none;
+  padding: 0;
+  margin: .95rem 0 0;
+}
+.vgr-profile-links li { margin: 0; padding: 0; }
+.vgr-profile-links a {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  line-height: 1;
+  text-decoration: none;
+}
+.vgr-profile-links a:visited { color: var(--accent); }
+.vgr-profile-links a:is(:hover,:focus-visible) { color: var(--accent); text-decoration: none; }
+.vgr-profile-links a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; border-radius: 2px; }
+.vgr-profile-links .vgr-profile-glyph {
+  display: inline-block;
+  font-size: 27.72px;
+  font-weight: normal;
+  font-style: normal;
+  font-variant: normal;
+  line-height: 1;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.vgr-profile-links .vgr-profile-label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.vgr-profile-links.vgr-profile-labeled .vgr-profile-label {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: .35rem 0 0;
+  clip-path: none;
+  overflow: visible;
+  line-height: 1.2;
+}
+@media (min-width: 58em) {
+  .vgr-profile-links .vgr-profile-glyph { font-size: 36px; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .vgr-profile-links a:hover .vgr-profile-glyph { transform: scale(1.2); }
+}
+@media (forced-colors: active) {
+  .vgr-profile-links a, .vgr-profile-links a:visited { color: LinkText; }
+}

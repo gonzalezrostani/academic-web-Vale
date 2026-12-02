@@ -1,0 +1,134 @@
+/* Research agenda and bibliography */
+:is(.rp-research, .rp-publications) {
+  --rp-rule: var(--line);
+  --rp-muted: var(--muted);
+  --rp-link: var(--accent);
+  min-width: 0;
+}
+:is(.rp-research, .rp-publications) [id] { scroll-margin-top: 5rem; }
+.rp-publications [hidden] { display: none !important; }
+.rp-research h2, .rp-group h2 { margin: 2rem 0 1.1rem; }
+.rp-area {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: clamp(1.5rem, 5vw, 4rem);
+  padding: 1.45rem 0 1.7rem;
+  border-top: 1px solid var(--rp-rule);
+}
+.rp-area h3 {
+  margin: 0 0 .65rem;
+  font-size: clamp(1.33rem, 2.1vw, 1.65rem);
+  line-height: 1.25;
+}
+.rp-area p { max-width: 63ch; margin: 0; }
+.rp-area h4 {
+  margin: 0 0 .5rem;
+  color: var(--rp-muted);
+  line-height: 1.4;
+}
+.rp-area-papers ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.rp-area-papers li { margin: .33rem 0; line-height: 1.45; }
+.rp-area-papers a, .rp-writing a { text-underline-offset: .15em; }
+.rp-writing { list-style: none; margin: 0; padding: 0; }
+.rp-writing li {
+  margin: .55rem 0;
+  color: var(--muted);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.rp-writing a { font-weight: 600; }
+.rp-writing time { white-space: nowrap; }
+.rp-topic-filter {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .45rem .85rem;
+  margin: .2rem 0 1.5rem;
+}
+.rp-topic-filter > span {
+  color: var(--ink);
+  font-weight: 600;
+}
+.rp-topic-choices {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .3rem;
+}
+.rp-topic-count {
+  flex-basis: 100%;
+  color: var(--rp-muted);
+  line-height: 1.45;
+  margin: 0;
+}
+.rp-topic-count:empty { position: absolute; width: 1px; height: 1px; overflow: hidden; }
+.rp-group { margin-block-end: 2.5rem; }
+.rp-group h2 small {
+  color: var(--rp-muted);
+  margin-left: .3em;
+  line-height: 1;
+  font-weight: 400;
+  letter-spacing: normal;
+  vertical-align: middle;
+}
+.rp-paper {
+  position: relative;
+  min-width: 0;
+  padding: .74rem 0 .78rem;
+  border-top: 1px solid var(--rp-rule);
+  overflow-wrap: anywhere;
+}
+.rp-paper:target { background: var(--wash); }
+.rp-paper h3 {
+  max-width: 80ch;
+  margin: 0 3.15rem .2rem 0;
+  color: var(--ink);
+  font-weight: 700;
+  line-height: 1.45;
+}
+.rp-paper p { margin: .2rem 0; }
+.rp-paper .rp-citation {
+  display: block;
+  margin: 0 3.15rem 0 0;
+  color: var(--rp-muted);
+  line-height: 1.48;
+}
+.rp-citation span + span::before {
+  content: "·";
+  margin-inline: .32em .4em;
+}
+.rp-paper-extra { max-width: 80ch; padding: .55rem 0 .3rem; }
+.rp-paper .rp-topics {
+  color: var(--rp-muted);
+  line-height: 1.45;
+}
+.rp-materials {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .15rem 1rem;
+  margin: 0 0 .35rem;
+  line-height: 1.55;
+}
+.rp-abstract { margin: .8rem 0 0; }
+.rp-abstract h4 {
+  margin: 0 0 .15rem;
+  color: var(--ink);
+  line-height: 1.4;
+}
+.rp-abstract p { line-height: 1.62; }
+.rp-abstract p + p { margin-top: .55rem; }
+@media (max-width: 660px) {
+  .rp-area { grid-template-columns: 1fr; gap: 1rem; }
+}
+
+
+/* Each agenda reads as a short essay, with its papers available underneath. */
+.rp-research .rp-area { display: block; }
+.rp-research .rp-area p { max-width: 75ch; }
+.rp-area-description { display: block; max-width: 75ch; }
+.rp-area-papers { margin-top: .7rem; }
+.rp-area-papers ul { margin-top: .5rem; }

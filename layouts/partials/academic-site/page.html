@@ -1,0 +1,62 @@
+{{ $page := .Params.site_page }}
+{{ $title := .Title }}{{ if not .IsHome }}{{ $title = printf "%s | %s" .Title .Site.Title }}{{ end }}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ $title }}</title>
+  <meta name="description" content="{{ .Description }}">
+  <link rel="canonical" href="https://gonzalez-rostani.com{{ .RelPermalink }}">
+  <meta property="og:title" content="{{ $title }}">
+  <meta property="og:description" content="{{ .Description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://gonzalez-rostani.com/site/portrait.jpg">
+  <link rel="icon" type="image/png" href="{{ (partial "functions/get_icon" 32).RelPermalink }}">
+  <link rel="stylesheet" href="/site/fonts/fonts.css">
+  {{ if .IsHome }}
+  <link rel="stylesheet" href="/site/css/profile-icons.css">
+  <link rel="stylesheet" href="/site/css/research-pages.css">
+  {{ end }}
+  <link rel="stylesheet" href="/site/css/site.css">
+  {{ if in (slice "publications" "research") $page }}
+  <link rel="stylesheet" href="/site/css/research-pages.css">
+  {{ else if eq $page "news" }}
+  <link rel="stylesheet" href="/site/css/news-page.css">
+  {{ else if not .IsHome }}
+  <link rel="stylesheet" href="/site/css/collection-pages.css">
+  {{ end }}
+  <link rel="stylesheet" href="/site/css/controls.css">
+  {{ if .IsHome }}<link rel="stylesheet" href="/site/css/home.css">{{ end }}
+  <script defer src="/site/js/search-data.js"></script>
+  {{ if .IsHome }}<script defer src="/site/js/legacy-home.js"></script>
+  {{ else if in (slice "publications" "research") $page }}<script defer src="/site/js/research-pages.js"></script>
+  {{ else if ne $page "news" }}<script defer src="/site/js/collection-pages.js"></script>{{ end }}
+  <script defer src="/site/js/interactions.js"></script>
+</head>
+<body data-page="{{ $page }}"><a class="skip" href="#main">Skip to content</a>
+<header class="site-header"><div class="wrap header-inner">
+  <a class="signature" href="/"{{ if .IsHome }} aria-current="page"{{ end }} aria-label="Valentina González-Rostani, home">V. González-Rostani</a>
+  <button class="header-action" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false">Menu</button>
+  <nav id="site-navigation" aria-label="Main navigation">{{ range .Site.Menus.main }}
+    <a href="{{ .URL }}"{{ if eq .URL $.RelPermalink }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}
+  </nav>
+  <button class="header-action" type="button" data-search-open aria-haspopup="dialog"><span class="search-symbol" aria-hidden="true"></span>Search</button>
+</div></header>
+<main id="main" tabindex="-1"{{ if not .IsHome }} class="wrap section-main"{{ end }}>
+{{ .RawContent | safeHTML }}
+</main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a href="/">Valentina González-Rostani</a><div class="footer-links">
+    <a href="/#contact">Contact</a> <a href="/img/Papers/CV_GonzalezRostani.pdf">CV</a>
+    <label class="theme-control">Appearance <select id="site-theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+  </div>
+</div></footer>
+<dialog class="search-dialog" id="site-search-dialog" aria-labelledby="search-heading">
+  <div class="search-content">
+    <div class="search-head"><h2 id="search-heading">Search this site</h2><button type="button" data-search-close>Close</button></div>
+    <label for="site-search-input">Search by title, topic, name, or year</label>
+    <input type="search" id="site-search-input" placeholder="Try collective bargaining" autocomplete="off">
+    <p id="site-search-status" role="status"></p><ul id="site-search-results"></ul>
+  </div>
+</dialog>
+</body></html>
