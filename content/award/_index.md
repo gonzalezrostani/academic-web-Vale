@@ -77,31 +77,8 @@ aliases:
 #vgr-award h3 { font-size: 1.15em; }
 #vgr-award p { margin: 0; }
 #vgr-award .award-cv { margin: 0 0 24px; }
-#vgr-award [hidden] { display: none !important; }
-#vgr-award .award-filters {
-  margin: 0 0 22px;
-  padding: 16px 20px;
-  border: 1px solid var(--line);
-  border-radius: 16px;
-  background: #fafaff;
-}
-.dark #vgr-award .award-filters { background: var(--card); }
-#vgr-award .award-filter-options { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-#vgr-award .award-filter-options button {
-  max-width: 100%;
-  padding: 8px 14px;
-  border: 2px solid var(--line);
-  border-radius: 999px;
-  background: var(--card);
-  color: var(--ink);
-  font: 700 .9em/1.4 'Roboto', sans-serif;
-  cursor: pointer;
-}
-#vgr-award .award-filter-options button:hover { border-color: #667eea; }
-#vgr-award .award-filter-options button[aria-pressed="true"] { background: #5063bc; border-color: #5063bc; color: #fff; }
-#vgr-award .award-filter-count { margin-top: 8px; font-size: .84em; color: var(--muted); }
 #vgr-award a { color: var(--link); text-decoration: underline; text-underline-offset: .14em; }
-#vgr-award :is(a, button, summary):focus-visible { outline: 3px solid #667eea; outline-offset: 4px; }
+#vgr-award :is(a, summary):focus-visible { outline: 3px solid #667eea; outline-offset: 4px; }
 #vgr-award .award-card {
   margin: 0 0 16px;
   padding: 20px 22px;
@@ -118,13 +95,20 @@ aliases:
 #vgr-award .award-prize .award-meta { margin: 6px 0; }
 #vgr-award .award-section-title { margin: 0 0 14px; }
 #vgr-award section + section { margin-top: 32px; }
-#vgr-award .award-grant { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 20px; }
-#vgr-award .award-logo {
+#vgr-award .award-grant {
+  --logo-width: 176px;
   display: grid;
-  place-items: center;
+  grid-template-columns: var(--logo-width) minmax(0, 1fr);
+  gap: 20px;
+}
+#vgr-award .award-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
   align-self: start;
-  width: 104px;
-  height: 76px;
+  width: var(--logo-width);
+  max-width: 100%;
+  height: 112px;
   padding: 8px;
   border: 1px solid #e5e7eb;
   border-radius: 10px;
@@ -132,18 +116,7 @@ aliases:
 }
 #vgr-award .award-logo img { display: block; width: 100%; height: 100%; object-fit: contain; margin: 0; }
 #vgr-award .award-logo.rsf { background: #25334b; border-color: #25334b; }
-#vgr-award .award-logo.rsf img { width: 48px; }
 #vgr-award .award-grant h3 { margin: 4px 0 0; }
-#vgr-award .vgr-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 12px; }
-#vgr-award .vgr-tags span {
-  padding: 4px 10px;
-  border-radius: 999px;
-  background: #f3f4f6;
-  border: 1px solid #e5e7eb;
-  color: #111827;
-  font-weight: 700;
-  font-size: .78em;
-}
 #vgr-award details { margin: 12px 0 0; padding: 0; border: 0; box-shadow: none; background: transparent; }
 #vgr-award summary, #vgr-award a.award-paper {
   display: inline-flex;
@@ -187,9 +160,8 @@ aliases:
 #vgr-award details .award-program { display: inline-block; margin-top: 12px; font-size: .94em; }
 @media (max-width: 640px) {
   #vgr-award .award-card { padding: 16px; }
-  #vgr-award .award-grant { grid-template-columns: minmax(0,1fr); gap: 10px; }
-  #vgr-award .award-logo { width: 98px; height: 55px; padding: 5px; }
-  #vgr-award .award-logo.rsf img { width: 34px; }
+  #vgr-award .award-grant { --logo-width: 152px; grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  #vgr-award .award-logo { height: 92px; padding: 6px; }
   #vgr-award .award-top { column-gap: 10px; }
   #vgr-award .award-top > :first-child { flex-basis: 12em; }
 }
@@ -200,11 +172,6 @@ aliases:
 
 <div id="vgr-award">
 <p class="award-cv"><a href="/img/Papers/CV_GonzalezRostani.pdf">For the full list view my CV</a></p>
-<div class="award-filters" hidden>
-<strong id="award-filter-label">Browse by research area</strong>
-<div class="award-filter-options" role="group" aria-labelledby="award-filter-label"><button type="button" value="" aria-pressed="true">All</button></div>
-<p class="award-filter-count" role="status" aria-live="polite" aria-atomic="true"></p>
-</div>
 <section aria-labelledby="grants-title">
 <h2 class="award-section-title" id="grants-title">Selected Grants</h2>
 <article class="award-card award-grant" aria-labelledby="rsf-title">
@@ -212,7 +179,6 @@ aliases:
 <div>
 <div class="award-top"><p class="award-meta">Russell Sage Foundation · <a href="https://www.russellsage.org/apply/info#:~:text=Core%20Research%20Grants">Core Research Grant</a></p><span class="award-figure">$175,000</span></div>
 <h3 id="rsf-title">Decoding Populism: Detecting, Contextualizing, and Assessing the Impact of Political Rhetoric</h3>
-<div class="vgr-tags" role="group" aria-label="Research areas"><span>💬 Narratives &amp; methods</span><span>🌍 Economic change &amp; representation</span></div>
 <div class="award-actions">
 <details>
 <summary>Project description</summary>
@@ -228,7 +194,6 @@ aliases:
 <div>
 <div class="award-top"><p class="award-meta">Schmidt Sciences · <a href="https://www.schmidtsciences.org/ai-at-work/">AI at Work</a></p><span class="award-figure">$210,000</span></div>
 <h3 id="schmidt-title">Workplace Governance, Collective Bargaining, and Worker Adjustment under Generative AI</h3>
-<div class="vgr-tags" role="group" aria-label="Research areas"><span>🤖 AI &amp; work</span><span>🌍 Economic change &amp; representation</span></div>
 <div class="award-actions">
 <details>
 <summary>Project description</summary>
@@ -244,7 +209,6 @@ aliases:
 <div>
 <div class="award-top"><p class="award-meta">OpenAI · <a href="https://openai.com/economic-research-collaborators/">Economic Research Exchange</a> Fellow</p><span class="award-figure">$115,000</span></div>
 <h3 id="openai-title">Collective Bargaining, Business AI Use, and Worker Adjustment under Generative AI</h3>
-<div class="vgr-tags" role="group" aria-label="Research areas"><span>🤖 AI &amp; work</span></div>
 <details>
 <summary>Project description</summary>
 <p>Two industries can employ people in the same occupations and still use AI quite differently. I’m developing a new measure of workplace AI adoption to capture that difference. I plan to use privacy-protected, industry-level data on business use of OpenAI tools to track how intensively each sector uses them and for which tasks, from drafting documents to writing code or automating a workflow. This would let us follow how the mix of tasks changes as adoption spreads.</p>
@@ -262,7 +226,6 @@ aliases:
 <time class="award-figure" datetime="2026">2026</time>
 </div>
 <p class="award-meta">American Political Science Association · Political Economy Section</p>
-<div class="vgr-tags" role="group" aria-label="Research areas"><span>🌍 Economic change &amp; representation</span><span>🤖 AI &amp; work</span><span>💬 Narratives &amp; methods</span></div>
 <div class="award-actions">
 <details>
 <summary>Project description</summary>
@@ -278,7 +241,6 @@ aliases:
 <span class="award-figure">Since <time datetime="2025">2025</time></span>
 </div>
 <p class="award-meta">Agencia Nacional de Investigación e Innovación (ANII) · Associate Researcher in Social Sciences</p>
-<div class="vgr-tags" role="group" aria-label="Research areas"><span>🌍 Economic change &amp; representation</span><span>🤖 AI &amp; work</span><span>💬 Narratives &amp; methods</span></div>
 <div class="award-actions">
 <details>
 <summary>Recognition details</summary>
@@ -294,7 +256,6 @@ aliases:
 <time class="award-figure" datetime="2023">2023</time>
 </div>
 <p class="award-meta">American Political Science Association · Political Economy Section</p>
-<div class="vgr-tags" role="group" aria-label="Research areas"><span>🌍 Economic change &amp; representation</span><span>🤖 AI &amp; work</span></div>
 <div class="award-actions">
 <details>
 <summary>Project description</summary>
@@ -310,7 +271,6 @@ aliases:
 <time class="award-figure" datetime="2022">2022</time>
 </div>
 <p class="award-meta">Summer school sponsored by the National Science Foundation (NSF)</p>
-<div class="vgr-tags" role="group" aria-label="Research areas"><span>🌍 Economic change &amp; representation</span><span>💬 Narratives &amp; methods</span></div>
 <div class="award-actions">
 <details>
 <summary>Project description</summary>
@@ -322,48 +282,3 @@ aliases:
 </article>
 </section>
 </div>
-<script>
-(() => {
-  const root = document.getElementById('vgr-award');
-  const filters = root.querySelector('.award-filters');
-  if (!filters.hidden) return;
-  const options = filters.querySelector('.award-filter-options');
-  const count = filters.querySelector('.award-filter-count');
-  const sections = root.querySelectorAll('section');
-  const cards = Array.from(root.querySelectorAll('.award-card'), card => ({
-    card,
-    areas: Array.from(card.querySelectorAll('.vgr-tags span'), tag => tag.textContent.trim())
-  }));
-  const areas = new Set(cards.flatMap(entry => entry.areas));
-  for (const area of areas) {
-    const button = document.createElement('button');
-    button.type = 'button';
-    button.value = area;
-    button.textContent = area;
-    button.setAttribute('aria-pressed', 'false');
-    options.appendChild(button);
-  }
-  function showArea(selected) {
-    let visible = 0;
-    for (const {card, areas} of cards) {
-      card.hidden = Boolean(selected) && !areas.includes(selected);
-      if (!card.hidden) visible++;
-    }
-    for (const section of sections) {
-      section.hidden = !section.querySelector('.award-card:not([hidden])');
-    }
-    for (const button of options.querySelectorAll('button')) {
-      button.setAttribute('aria-pressed', String(button.value === selected));
-    }
-    count.textContent = selected
-      ? 'Showing ' + visible + ' of ' + cards.length + ' entries'
-      : 'Showing all ' + cards.length + ' entries';
-  }
-  options.addEventListener('click', event => {
-    const button = event.target.closest('button');
-    if (button) showArea(button.value);
-  });
-  showArea('');
-  filters.hidden = false;
-})();
-</script>
