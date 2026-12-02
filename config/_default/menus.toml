@@ -1,67 +1,29 @@
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
-
 [[main]]
-  name = "Home"
-  url = "#about"
+  name = "Publications"
+  url = "/publications/"
   weight = 10
 
 [[main]]
-  name = "Teaching"
-  url = "courses/"
-  weight = 40
+  name = "Research areas"
+  url = "/research/"
+  weight = 20
 
 [[main]]
-  name = "Research"
-  url = "#projects2"
-  weight = 33
+  name = "Awards & Grants"
+  url = "/award/"
+  weight = 30
 
 [[main]]
   name = "News"
-  url = "#news"
-  weight = 32  
-
+  url = "/news/"
+  weight = 40
 
 [[main]]
-    name = "Awards and Grants"
-    url = "award/"
-    weight = 50
-
+  name = "Teaching"
+  url = "/courses/"
+  weight = 50
 
 [[main]]
   name = "Resources"
-  url = "resources/"
-  weight = 50
-
-
-#[[main]]
- #   name = "Posts"
-  #  url = "posts/"
-   # weight = 60
-    
-[[main]]
-  name = "Contact"
-  url = "#contact"
-  weight = 70
-
-# Link to a PDF of your resume/CV from the menu.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
-# [[main]]
-#    name = "CV"
-#    url = "files/cv.pdf"
-#    weight = 70
-
-# Navigation Links
-#   To link a homepage widget, specify the URL as a hash `#` followed by the filename of the
-#     desired widget in your `content/home/` folder.
-#   The weight parameter defines the order that the links will appear in.
-
-
-
-
-
-
-# Link to a PDF of your resume/CV from the menu.
-# To enable, copy your resume/CV to `static/files/cv.pdf` and uncomment the lines below.
+  url = "/resources/"
+  weight = 60

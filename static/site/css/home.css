@@ -1,0 +1,28 @@
+.profile-band {
+  background-color: var(--section-blue);
+  color: #fff;
+  --accent: #fff;
+}
+.profile-band .profile {
+  align-items: center;
+  padding-block: clamp(1.6rem, 3.5vw, 2.8rem);
+}
+.profile-band a { color: var(--accent); }
+.profile-band a:focus-visible { outline-color: currentColor; }
+.profile-band + .home-sections > section:first-child { border-top: 0; }
+
+.home-awards { container: featured-awards / inline-size; }
+.home-papers li > a { font-weight: 700; }
+.home-awards li > a { font-weight: 600; }
+.home-awards .award-note { color: var(--muted); }
+.home-awards abbr { text-decoration: none; }
+@container featured-awards (max-width: 38rem) {
+  .home-awards .award-long-form { display: none; }
+}
+
+@media (max-width: 620px) {
+  .profile-band .profile {
+    align-items: stretch;
+    padding-block: 1.35rem 1.5rem;
+  }
+}
