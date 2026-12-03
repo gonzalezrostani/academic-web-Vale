@@ -21,7 +21,7 @@ aliases: ["/cv/", "/awards/"]
 <div>
 <div class="cl-award-top">
 <p class="cl-award-meta">Russell Sage Foundation · <a href="https://www.russellsage.org/apply/info#:~:text=Core%20Research%20Grants">Core Research Grant</a>
-</p><span class="cl-award-figure">$175,000</span>
+</p><span class="cl-award-figure">$200,000</span>
 </div>
 <details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="rsf-details">
 <summary aria-label="Details for Decoding Populism: Detecting, Contextualizing, and Assessing the Impact of Political Rhetoric">
