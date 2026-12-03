@@ -91,7 +91,7 @@ and a Fellow of OpenAI’s
 <p>My research has received <a href="/award/#grants-title">more than $500,000 in competitive support</a>, including funding from the <a href="https://www.russellsage.org/apply/info" rel="noopener" target="_blank">Russell Sage Foundation</a> (Core Research Grant),
 <a href="https://www.schmidtsciences.org/ai-at-work/" rel="noopener" target="_blank">Schmidt Sciences’ AI at Work initiative</a>,
 and OpenAI’s
-<a href="https://openai.com/economic-research-exchange/" rel="noopener" target="_blank"><i>Economic Research Exchange</i></a>. I have also received the APSA Political Economy Section’s Rosenbluth Junior Scholar Award and support from Princeton University’s Bobst Center for Peace and Justice.</p>
+<a href="https://openai.com/economic-research-exchange/" rel="noopener" target="_blank"><i>Economic Research Exchange</i></a>. Additional support has come from Princeton University’s Bobst Center for Peace and Justice and from two USC institutions, the Center for International Studies and the Institute on Ethics and Trust in Computing. I also received the Rosenbluth Junior Scholar Award from APSA’s Political Economy Section.</p>
 <h3 id="bio-teaching">Teaching and public engagement</h3>
 <p>At USC, I direct the Methods and Research Tools field and represent methods on the PhD Steering Committee. I teach text-as-data, data analysis, and international political economy. Through the
 <a href="https://mpeprogram.com/" rel="noopener" target="_blank">Mobilization &amp; Political Economy NSF-REU program</a>,
