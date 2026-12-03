@@ -25,7 +25,7 @@ layout: academic-site
 <a href="https://dornsife.usc.edu/poir/" rel="noopener" target="_blank">University of Southern California</a>
 and a Fellow of OpenAI’s
 <a href="https://openai.com/economic-research-exchange/" rel="noopener" target="_blank"><i>Economic Research Exchange</i></a>
-(2026–2027). My research on technology, labor, and political representation has received <a href="/award/#grants-title">more than $500,000 in competitive research support</a>.</p>
+(2026–2027).</p>
 <div class="intro-links">
 <a href="#biography">Full biography</a>
 </div>
@@ -85,13 +85,13 @@ and a Fellow of OpenAI’s
 (2025–2026), contributing to its committee on economic inequality and the labor force. Related work investigates how globalization, automation, and labor-market change affect unions, political representation, populism, inequality, and democratic conflict across Europe, North America, and Latin America.</p>
 <p>Methodologically, I combine causal inference, survey and conjoint experiments, computational text analysis, and LLM-assisted measurement. I build reproducible pipelines for analyzing large collections of unstructured text and develop validated measures that connect technological and institutional change with labor-market and political outcomes. My methodological contributions include sentence-level measures of political narratives, tools for detecting AI-assisted survey responses, and frameworks for using agentic AI to support transparent measurement and validation in empirical social science.</p>
 <h3 id="bio-recognition">Publications and recognition</h3>
-<p>My work has appeared in <i>The Journal of Politics</i>, <i>Ecological Economics</i>, <i>Political Science Research and Methods</i>, and <i>Legislative Studies Quarterly</i>. My paper on automation and restoration politics is conditionally accepted at <i>Comparative Political Studies</i>. My dissertation, <i>Political-Economic Polarization</i>, received the
+<p>My work has appeared or is forthcoming in <i>The Journal of Politics</i>, <i>Ecological Economics</i>, <i>Political Science Research and Methods</i>, <i>Legislative Studies Quarterly</i>, and <i>Comparative Political Studies</i>. My dissertation, <i>Political-Economic Polarization</i>, received the
 <a href="https://apsanet.org/membership/organized-sections/organized-section-awards/past-awards/section-25/#dissertation" rel="noopener" target="_blank"><i>Mancur Olson Best Dissertation Award in Political Economy</i></a>
-(2026). My research has received support from <a href="https://www.russellsage.org/apply/info" rel="noopener" target="_blank">Russell Sage Foundation</a> (Core Research Grant),
+(2026).</p>
+<p>My research has received <a href="/award/#grants-title">more than $500,000 in competitive support</a>, including funding from the <a href="https://www.russellsage.org/apply/info" rel="noopener" target="_blank">Russell Sage Foundation</a> (Core Research Grant),
 <a href="https://www.schmidtsciences.org/ai-at-work/" rel="noopener" target="_blank">Schmidt Sciences’ AI at Work initiative</a>,
-OpenAI’s
-<a href="https://openai.com/economic-research-exchange/" rel="noopener" target="_blank"><i>Economic Research Exchange</i></a>,
-the APSA Political Economy Section’s Rosenbluth Junior Scholar Award, and Princeton University’s Bobst Center for Peace and Justice, among others.</p>
+and OpenAI’s
+<a href="https://openai.com/economic-research-exchange/" rel="noopener" target="_blank"><i>Economic Research Exchange</i></a>. I have also received the APSA Political Economy Section’s Rosenbluth Junior Scholar Award and support from Princeton University’s Bobst Center for Peace and Justice.</p>
 <h3 id="bio-teaching">Teaching and public engagement</h3>
 <p>At USC, I direct the Methods and Research Tools field and represent methods on the PhD Steering Committee. I teach text-as-data, data analysis, and international political economy. Through the
 <a href="https://mpeprogram.com/" rel="noopener" target="_blank">Mobilization &amp; Political Economy NSF-REU program</a>,
