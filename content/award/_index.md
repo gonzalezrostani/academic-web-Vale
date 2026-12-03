@@ -1,6 +1,6 @@
 ---
 title: "Awards and Grants"
-description: "I’m grateful to the institutions that have recognized my work and supported my research on technology, labor, and politics. Below are selected grants and awards, with links to the projects behind them."
+description: "I’m grateful to the institutions that have recognized my work and provided more than $500,000 in competitive support for my research on technology, labor, and politics. Below are selected grants and awards, with links to the projects behind them."
 site_page: awards
 layout: academic-site
 aliases: ["/cv/", "/awards/"]
@@ -9,7 +9,7 @@ aliases: ["/cv/", "/awards/"]
 <div id="vgr-award" class="collection-page collection-awards">
 <header class="page-head section-banner">
 <h1>Awards and Grants</h1>
-<p class="cl-lead">I’m grateful to the institutions that have recognized my work and supported my research on technology, labor, and politics. Below are selected grants and awards, with links to the projects behind them.</p>
+<p class="cl-lead">I’m grateful to the institutions that have recognized my work and provided more than $500,000 in competitive support for my research on technology, labor, and politics. Below are selected grants and awards, with links to the projects behind them.</p>
 </header>
 <p class="cl-award-cv"><a href="/img/Papers/CV_GonzalezRostani.pdf">For the full list view my CV</a>
 </p>
