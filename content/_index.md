@@ -65,7 +65,11 @@ and a Fellow of OpenAI’s
 </li>
 <li>
   <a href="/award/#rsf-title">Russell Sage <span class="award-long-form">Foundation Core Research </span>Grant</a>
-  <span class="award-note">· <span class="award-long-form">Decoding Populism · </span>$175,000</span>
+  <span class="award-note">· <span class="award-long-form">Decoding Populism · </span>$200,000</span>
+</li>
+<li>
+  <a href="/award/#schmidt-title">Schmidt Sciences · AI at Work</a>
+  <span class="award-note">· $200,000</span>
 </li>
 </ul>
 </section>

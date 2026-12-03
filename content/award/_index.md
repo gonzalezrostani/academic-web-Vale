@@ -37,13 +37,13 @@ aliases: ["/cv/", "/awards/"]
 </details>
 </div>
 </article>
-<article aria-labelledby="schmidt-title" class="cl-award-card cl-award-grant">
+<article data-expand-on-link aria-labelledby="schmidt-title" class="cl-award-card cl-award-grant">
 <div class="cl-award-logo"><img alt="" src="/img/awards/schmidt-sciences.svg"/>
 </div>
 <div>
 <div class="cl-award-top">
 <p class="cl-award-meta">Schmidt Sciences · <a href="https://www.schmidtsciences.org/ai-at-work/">AI at Work</a>
-</p><span class="cl-award-figure">$210,000</span>
+</p><span class="cl-award-figure">$200,000</span>
 </div>
 <details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="schmidt-details">
 <summary aria-label="Details for Workplace Governance, Collective Bargaining, and Worker Adjustment under Generative AI">
@@ -53,6 +53,7 @@ aliases: ["/cv/", "/awards/"]
 <h4>Project description</h4>
 <p>Who gets a say when an employer introduces generative AI? We study the answers unions and employers have written into collective bargaining agreements. Drawing on more than 80,000 agreements collected across eight countries, we examine when contracts require advance notice, limit workplace monitoring, or give workers time to retrain. We ask how these terms vary with the kinds of tasks AI can change and with the institutions that govern bargaining.</p>
 <p>A signed contract tells us what both sides accepted. It leaves open which terms mattered most to each side. In survey experiments in the United States, Canada, Italy, and Spain, we draw on language from actual agreements to ask workers and managers which protections they would support. We also ask whether learning what unions have negotiated elsewhere changes workers’ interest in bargaining over AI in their own workplace. The research team also includes <a href="https://sites.google.com/view/paolo-agnolin">Paolo Agnolin</a>.</p>
+<p>Schmidt Sciences also supported the project with a $10,000 AI at Work Proposal Development Award.</p>
 <p class="cl-award-material"><a aria-label="Related working paper for the Schmidt Sciences project" class="cl-award-paper content-material" href="/img/Papers/Agnolin_GonzalezRostani.pdf">Related working paper</a>
 </p>
 </div>
@@ -83,6 +84,26 @@ aliases: ["/cv/", "/awards/"]
 </section>
 <section aria-labelledby="awards-title">
 <h2 class="cl-award-section-title" id="awards-title">Selected Awards</h2>
+<article data-expand-on-link aria-labelledby="ietc-title" class="cl-award-card cl-award-grant">
+<div class="cl-award-logo"><img alt="" src="/img/awards/usc-ietc.webp"/></div>
+<div>
+<div class="cl-award-top">
+<p class="cl-award-meta"><a href="https://sites.usc.edu/ietc/">USC Institute on Ethics and Trust in Computing</a></p>
+<span class="cl-award-figure">$22,000</span>
+</div>
+<details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="ietc-details">
+<summary aria-label="Details for The Political Economy of AI Infrastructure and Investments">
+<h3 id="ietc-title">The Political Economy of AI Infrastructure and Investments</h3><span aria-hidden="true" class="cl-award-plus vgr-disclosure-mark"></span>
+</summary>
+<div class="cl-award-extra">
+<h4>Project description</h4>
+<p>Which data-center proposals do Americans favor, and which do they expect public officials to choose? In a survey experiment, 1,500 U.S. adults will compare pairs of proposals. Their responses will show where people’s own preferences diverge from the decisions they expect officials to make.</p>
+<p>I will also interview managers and survey 1,200 U.S. managers about how they prioritize AI investments and what they expect those investments to mean for jobs, productivity, and competitiveness.</p>
+<p>Project period: January 2027 through June 2028.</p>
+</div>
+</details>
+</div>
+</article>
 <article data-expand-on-link aria-labelledby="olson-title" class="cl-award-card cl-award-prize">
 <details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="olson-details">
 <summary aria-label="Details for Mancur Olson Best Dissertation Award" class="cl-award-top">
