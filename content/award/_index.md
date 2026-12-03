@@ -73,29 +73,12 @@ aliases: ["/cv/", "/awards/"]
 </summary>
 <div class="cl-award-extra">
 <h4>Project description</h4>
-<p>Two industries can employ people in the same occupations and still use AI quite differently. I’m developing a new measure of workplace AI adoption to capture that difference. I plan to use privacy-protected, industry-level data on business use of OpenAI tools to track how intensively each sector uses them and for which tasks, from drafting documents to writing code or automating a workflow. This would let us follow how the mix of tasks changes as adoption spreads.</p>
-<p>I’ll link that measure to collective bargaining agreements (CBAs) in the United States and Canada to study who gets a voice in how AI is introduced at work. When contracts come up for renewal in industries where AI use is growing, do unions and employers negotiate advance notice, retraining, or the right to have a person review an automated decision? Comparing changes in business use with changes in contract language will help identify where negotiated protections keep pace with adoption and where workers face new uses of AI under older rules.</p>
+<p>Two firms can generate the same number of ChatGPT messages even if many workers use it occasionally in one and only a few use it heavily in the other. We’re developing measures of workplace AI adoption from privacy-protected records covering millions of messages in participating employers’ ChatGPT workspaces. We’ll measure what share of workers with access use ChatGPT each week, how many days they use it, and how many messages they send per active day.</p>
+<p>We’ll also track how use spreads across departments and how workers use AI for recurring tasks. For example, when preparing a weekly report, does a worker ask ChatGPT to write the first draft or to give feedback on a draft they wrote? Measuring how often workers delegate the drafting itself will let us compare people doing similar jobs across industries and countries.</p>
+<p>I’ll link these industry-level measures to collective bargaining agreements (CBAs) in the United States and Canada to study who gets a voice in how AI is introduced at work. When contracts come up for renewal in industries where AI use is growing, do unions and employers negotiate advance notice, retraining, or the right to have a person review an automated decision? Comparing changes in business use with changes in contract language will help identify where negotiated protections keep pace with adoption and where workers face new uses of AI under older rules.</p>
 <p>The one-year data partnership provides $25,000 for my work as principal investigator and $90,000 for an in-house data science role at OpenAI. I selected my student <a href="https://salasgim.github.io/">Claudia Salas Gimenez</a> to carry out that work as the project’s designated research assistant.</p>
 <p class="cl-award-material"><a class="cl-award-program content-material" href="https://openai.com/economic-research-collaborators/">Meet the OpenAI Economic Research Exchange cohort</a>
 </p>
-</div>
-</details>
-</div>
-</article>
-<article data-expand-on-link aria-labelledby="cis-title" class="cl-award-card cl-award-grant">
-<div class="cl-award-logo"><img alt="" src="/img/awards/usc-cis.webp"/></div>
-<div>
-<div class="cl-award-top">
-<p class="cl-award-meta"><a href="https://dornsife.usc.edu/cis/faculty-support/">USC Center for International Studies</a></p>
-<span class="cl-award-figure">$103,636</span>
-</div>
-<details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="cis-details">
-<summary>
-<h3 id="cis-title">Faculty Research Grants and Graduate Research Assistantships</h3><span aria-hidden="true" class="cl-award-plus vgr-disclosure-mark"></span>
-</summary>
-<div class="cl-award-extra">
-<p>I received two faculty research grants of $10,000 each ($20,000 total). The first supported my research on how AI assistance changes the way people work and what those changes mean for policy. The second supported my research on the political economy of AI infrastructure, with a focus on data centers.</p>
-<p>The Center awarded $83,636 for two graduate research assistantships, with $41,200 for 2025–26 and $42,436 for 2026–27.</p>
 </div>
 </details>
 </div>
@@ -116,6 +99,24 @@ aliases: ["/cv/", "/awards/"]
 <p>Which data-center proposals do Americans favor, and which do they expect public officials to choose? In a survey experiment, 1,500 U.S. adults will compare pairs of proposals. Their responses will show where people’s own preferences diverge from the decisions they expect officials to make.</p>
 <p>I will also interview managers and survey 1,200 U.S. managers about how they prioritize AI investments and what they expect those investments to mean for jobs, productivity, and competitiveness.</p>
 <p>Project period: January 2027 through June 2028.</p>
+</div>
+</details>
+</div>
+</article>
+<article data-expand-on-link aria-labelledby="cis-title" class="cl-award-card cl-award-grant">
+<div class="cl-award-logo"><img alt="" src="/img/awards/usc-cis.webp"/></div>
+<div>
+<div class="cl-award-top">
+<p class="cl-award-meta"><a href="https://dornsife.usc.edu/cis/faculty-support/">USC Center for International Studies</a></p>
+<span class="cl-award-figure">$103,636</span>
+</div>
+<details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="cis-details">
+<summary>
+<h3 id="cis-title">Faculty Research Grants and Graduate Research Assistantships</h3><span aria-hidden="true" class="cl-award-plus vgr-disclosure-mark"></span>
+</summary>
+<div class="cl-award-extra">
+<p>I received two faculty research grants of $10,000 each ($20,000 total). The first supported my research on how AI assistance changes the way people work and what those changes mean for policy. The second supported my research on the political economy of AI infrastructure, with a focus on data centers.</p>
+<p>The Center awarded $83,636 for two graduate research assistantships, with $41,200 for 2025–26 and $42,436 for 2026–27.</p>
 </div>
 </details>
 </div>
