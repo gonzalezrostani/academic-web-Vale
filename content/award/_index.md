@@ -93,8 +93,8 @@ aliases: ["/cv/", "/awards/"]
 <h3 id="cis-title">Faculty Research Grants and Graduate Research Assistantships</h3><span aria-hidden="true" class="cl-award-plus vgr-disclosure-mark"></span>
 </summary>
 <div class="cl-award-extra">
-<p>I received two faculty research grants of $10,000 each ($20,000 total). The first supported my research on how AI assistance changes the way people work and what those changes mean for policy.</p>
-<p>The Center awarded $83,636 for two graduate research assistantships, with $41,200 for 2025–26 and $42,436 for 2026–27. Each assistantship covered 20 hours per week for two semesters.</p>
+<p>I received two faculty research grants of $10,000 each ($20,000 total). The first supported my research on how AI assistance changes the way people work and what those changes mean for policy. The second supported my research on the political economy of AI infrastructure, with a focus on data centers.</p>
+<p>The Center awarded $83,636 for two graduate research assistantships, with $41,200 for 2025–26 and $42,436 for 2026–27.</p>
 </div>
 </details>
 </div>
