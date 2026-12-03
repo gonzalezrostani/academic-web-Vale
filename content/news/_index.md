@@ -379,7 +379,7 @@ layout: academic-site
 <li class="news-event" id="news-2025-center-for-international-studies-research-assistant-award-41" tabindex="-1">
 <div class="news-event-meta"><span class="news-date">2025</span><span class="news-kind type-award">Grant</span>
 </div>
-<div class="news-event-body"><span class="news-event-text">Center for International Studies Research Assistant Award - $41,000</span> <span class="news-event-place">USC</span>
+<div class="news-event-body"><span class="news-event-text">Center for International Studies Research Assistant Award - $41,200</span> <span class="news-event-place">USC</span>
 </div>
 </li>
 <li class="news-event" id="news-2025-ws-x-columbia-university-the-return-of-donald" tabindex="-1">

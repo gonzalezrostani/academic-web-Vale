@@ -597,7 +597,7 @@ subtitle = ""
         <tr>
           <td>2025</td>
           <td><span class="event-type type-award">Grant</span></td>
-          <td>Center for International Studies Research Assistant Award - $41,000</td>
+          <td>Center for International Studies Research Assistant Award - $41,200</td>
           <td>USC</td>
         </tr>
         <tr>

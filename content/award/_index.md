@@ -81,6 +81,24 @@ aliases: ["/cv/", "/awards/"]
 </details>
 </div>
 </article>
+<article data-expand-on-link aria-labelledby="cis-title" class="cl-award-card cl-award-grant">
+<div class="cl-award-logo"><img alt="" src="/img/awards/usc-cis.webp"/></div>
+<div>
+<div class="cl-award-top">
+<p class="cl-award-meta"><a href="https://dornsife.usc.edu/cis/faculty-support/">USC Center for International Studies</a></p>
+<span class="cl-award-figure">$103,636</span>
+</div>
+<details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="cis-details">
+<summary>
+<h3 id="cis-title">Faculty Research Grants and Graduate Research Assistantships</h3><span aria-hidden="true" class="cl-award-plus vgr-disclosure-mark"></span>
+</summary>
+<div class="cl-award-extra">
+<p>I received two faculty research grants of $10,000 each ($20,000 total). The first supported my research on how AI assistance changes the way people work and what those changes mean for policy.</p>
+<p>The Center awarded $83,636 for two graduate research assistantships, with $41,200 for 2025–26 and $42,436 for 2026–27. Each assistantship covered 20 hours per week for two semesters.</p>
+</div>
+</details>
+</div>
+</article>
 <article data-expand-on-link aria-labelledby="ietc-title" class="cl-award-card cl-award-grant">
 <div class="cl-award-logo"><img alt="" src="/img/awards/usc-ietc.webp"/></div>
 <div>
