@@ -25,7 +25,7 @@ layout: academic-site
 <a href="https://dornsife.usc.edu/poir/" rel="noopener" target="_blank">University of Southern California</a>
 and a Fellow of OpenAI’s
 <a href="https://openai.com/economic-research-exchange/" rel="noopener" target="_blank"><i>Economic Research Exchange</i></a>
-(2026–2027).</p>
+(2026–2027). My research on technology, labor, and political representation has received <a href="/award/#grants-title">more than $500,000 in competitive research support</a>.</p>
 <div class="intro-links">
 <a href="#biography">Full biography</a>
 </div>
@@ -61,11 +61,11 @@ and a Fellow of OpenAI’s
 <ul class="home-awards">
 <li>
   <a href="/award/#olson-title">Mancur Olson <span class="award-long-form">Best Dissertation </span>Award<span class="award-long-form"> in Political Economy</span></a>
-  <span class="award-note">· <abbr title="American Political Science Association">APSA</abbr> · 2026</span>
+  <span class="award-note">· 2026</span>
 </li>
 <li>
   <a href="/award/#rsf-title">Russell Sage <span class="award-long-form">Foundation Core Research </span>Grant</a>
-  <span class="award-note">· <span class="award-long-form">Decoding Populism · </span>$200,000</span>
+  <span class="award-note">· $200,000</span>
 </li>
 <li>
   <a href="/award/#schmidt-title">Schmidt Sciences · AI at Work</a>
@@ -80,12 +80,12 @@ and a Fellow of OpenAI’s
 <div class="bio-prose">
 <h3 id="bio-research">Research and methods</h3>
 <p>My research sits at the intersection of political economy and political methodology. I examine how globalization, automation, and AI reshape work, inequality, collective action, political representation, and democratic politics across advanced economies and the Global South.</p>
-<p>I study how businesses adopt AI, how unions bargain over its use, and whether worker protections keep pace. I draw on a cross-national archive of more than 80,000 collective bargaining agreements, measures of business AI use and occupational exposure, and original surveys of workers and managers. I served on the
+<p>I lead a comparative study of what unions and employers negotiate when firms introduce AI. My collaborators and I examine more than 80,000 collective bargaining agreements across eight countries to trace which protections workers secure, from advance notice to time for retraining. We also use measures of business AI use and occupational exposure, alongside original surveys of workers and managers. I served on the
 <a href="https://www.cambridge.org/us/universitypress/subjects/politics-international-relations/comparative-politics/artificial-intelligence-politics-and-political-science?format=PB&amp;isbn=9781047774727#description" rel="noopener" target="_blank"><i>APSA Task Force on AI and Political Science</i></a>
 (2025–2026), contributing to its committee on economic inequality and the labor force. Related work investigates how globalization, automation, and labor-market change affect unions, political representation, populism, inequality, and democratic conflict across Europe, North America, and Latin America.</p>
 <p>Methodologically, I combine causal inference, survey and conjoint experiments, computational text analysis, and LLM-assisted measurement. I build reproducible pipelines for analyzing large collections of unstructured text and develop validated measures that connect technological and institutional change with labor-market and political outcomes. My methodological contributions include sentence-level measures of political narratives, tools for detecting AI-assisted survey responses, and frameworks for using agentic AI to support transparent measurement and validation in empirical social science.</p>
 <h3 id="bio-recognition">Publications and recognition</h3>
-<p>My work has appeared in the <i>Journal of Politics</i>, <i>Ecological Economics</i>, and <i>Political Science Research and Methods</i>. My paper on automation and restoration politics is conditionally accepted at <i>Comparative Political Studies</i>. My scholarship has received several honors, including the
+<p>My work has appeared in <i>The Journal of Politics</i>, <i>Ecological Economics</i>, <i>Political Science Research and Methods</i>, and <i>Legislative Studies Quarterly</i>. My paper on automation and restoration politics is conditionally accepted at <i>Comparative Political Studies</i>. My dissertation, <i>Political-Economic Polarization</i>, received the
 <a href="https://apsanet.org/membership/organized-sections/organized-section-awards/past-awards/section-25/#dissertation" rel="noopener" target="_blank"><i>Mancur Olson Best Dissertation Award in Political Economy</i></a>
 (2026). My research has received support from <a href="https://www.russellsage.org/apply/info" rel="noopener" target="_blank">Russell Sage Foundation</a> (Core Research Grant),
 <a href="https://www.schmidtsciences.org/ai-at-work/" rel="noopener" target="_blank">Schmidt Sciences’ AI at Work initiative</a>,
@@ -93,9 +93,9 @@ OpenAI’s
 <a href="https://openai.com/economic-research-exchange/" rel="noopener" target="_blank"><i>Economic Research Exchange</i></a>,
 the APSA Political Economy Section’s Rosenbluth Junior Scholar Award, and Princeton University’s Bobst Center for Peace and Justice, among others.</p>
 <h3 id="bio-teaching">Teaching and public engagement</h3>
-<p>At USC, I teach courses on text-as-data, data analysis, and international political economy, and I serve as the faculty representative for methods on the PhD Steering Committee. I care deeply about teaching, mentorship, and building inclusive pathways into research. I am also affiliated with the
+<p>At USC, I direct the Methods and Research Tools field and represent methods on the PhD Steering Committee. I teach text-as-data, data analysis, and international political economy. Through the
 <a href="https://mpeprogram.com/" rel="noopener" target="_blank">Mobilization &amp; Political Economy NSF-REU program</a>,
-where I mentor students from underrepresented backgrounds as they prepare for graduate study and research careers.</p>
+I mentor students from underrepresented backgrounds as they prepare for graduate study and research careers.</p>
 <p>I co-direct
 <a href="https://www.razonesypersonas.com/" rel="noopener" target="_blank"><i>Razones y Personas</i></a>,
 a long-running platform where social scientists publish public-facing work on politics and policy, with a particular focus on Latin America and Uruguay.</p>
