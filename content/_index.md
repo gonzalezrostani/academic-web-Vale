@@ -69,7 +69,7 @@ and a Fellow of OpenAI’s
 </li>
 <li>
   <a href="/award/#schmidt-title">Schmidt Sciences · AI at Work</a>
-  <span class="award-note">· $200,000</span>
+  <span class="award-note">· $210,000</span>
 </li>
 </ul>
 </section>

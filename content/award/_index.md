@@ -81,9 +81,6 @@ aliases: ["/cv/", "/awards/"]
 </details>
 </div>
 </article>
-</section>
-<section aria-labelledby="awards-title">
-<h2 class="cl-award-section-title" id="awards-title">Selected Awards</h2>
 <article data-expand-on-link aria-labelledby="ietc-title" class="cl-award-card cl-award-grant">
 <div class="cl-award-logo"><img alt="" src="/img/awards/usc-ietc.webp"/></div>
 <div>
@@ -104,6 +101,9 @@ aliases: ["/cv/", "/awards/"]
 </details>
 </div>
 </article>
+</section>
+<section aria-labelledby="awards-title">
+<h2 class="cl-award-section-title" id="awards-title">Selected Awards</h2>
 <article data-expand-on-link aria-labelledby="olson-title" class="cl-award-card cl-award-prize">
 <details class="cl-award-details vgr-disclosure vgr-title-disclosure" id="olson-details">
 <summary aria-label="Details for Mancur Olson Best Dissertation Award" class="cl-award-top">
