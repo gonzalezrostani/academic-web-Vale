@@ -25,14 +25,38 @@ layout: academic-site
 </details>
 <details class="news-year vgr-disclosure vgr-disclosure-row" id="news-year-2026" open="">
 <summary>
-<h2>2026 <span class="news-year-count">45 events</span><span aria-hidden="true" class="vgr-disclosure-mark"></span>
+<h2>2026 <span class="news-year-count">49 events</span><span aria-hidden="true" class="vgr-disclosure-mark"></span>
 </h2>
 </summary>
 <ul class="news-events">
+<li class="news-event" id="news-2026-lsq-acceptance" tabindex="-1">
+<div class="news-event-meta"><span class="news-date">December 2026</span><span class="news-kind type-publication">Publication</span>
+</div>
+<div class="news-event-body"><span class="news-event-text"><i>Legislative Studies Quarterly</i> accepted <a href="https://gonzalez-rostani.netlify.app/img/Papers/Immigration.pdf">Competing Narratives of Welcome? Migration Shocks and Elite Communication</a>, my paper with José Incio and Guillermo Lezama.</span>
+</div>
+</li>
+<li class="news-event" id="news-2026-usc-ietc-grant" tabindex="-1">
+<div class="news-event-meta"><span class="news-date">December 2026</span><span class="news-kind type-award">Grant</span>
+</div>
+<div class="news-event-body"><span class="news-event-text">The USC Institute on Ethics and Trust in Computing awarded me $22,000 for <a href="/award/#ietc-title">The Political Economy of AI Infrastructure and Investments</a>.</span>
+</div>
+</li>
+<li class="news-event" id="news-2026-rsf-decoding-populism" tabindex="-1">
+<div class="news-event-meta"><span class="news-date">November 2026</span><span class="news-kind type-award">Grant</span>
+</div>
+<div class="news-event-body"><span class="news-event-text">The Russell Sage Foundation awarded our team a $200,000 Core Research Grant for <a href="/award/#rsf-title">Decoding Populism</a>, a project with Bree Bang-Jensen and Michael Colaresi on how candidates use populist rhetoric and how voters respond.</span>
+</div>
+</li>
 <li class="news-event" id="news-2026-usc-sociology-speaker-series" tabindex="-1">
 <div class="news-event-meta"><span class="news-date">November 2026</span><span class="news-kind type-talk">Talk</span>
 </div>
-<div class="news-event-body"><span class="news-event-text">Department Speaker Series, Department of Sociology, University of Southern California. <span class="scheduled-tag">(Scheduled)</span></span> <span class="news-event-place">Los Angeles, CA</span>
+<div class="news-event-body"><span class="news-event-text">I presented my research on the protections unions negotiate in collective bargaining agreements at the USC Department of Sociology’s speaker series.</span> <span class="news-event-place">Los Angeles, CA</span>
+</div>
+</li>
+<li class="news-event" id="news-2026-cps-conditional-acceptance" tabindex="-1">
+<div class="news-event-meta"><span class="news-date">October 2026</span><span class="news-kind type-publication">Publication</span>
+</div>
+<div class="news-event-body"><span class="news-event-text"><i>Comparative Political Studies</i> conditionally accepted my paper <a href="https://gonzalez-rostani.netlify.app/img/Papers/APSA_Automation_Culture.pdf">From Robot and AI Threats to Restoration Politics: The Role of Perceived Marginalization and Nostalgia</a>.</span>
 </div>
 </li>
 <li class="news-event" id="news-2026-taxing-the-super-rich" tabindex="-1">
