@@ -131,7 +131,7 @@ aliases: ["/cv/", "/awards/"]
 <h4>Recognition details</h4>
 <p>In 2025, I was selected as an Associate Researcher in Social Sciences in Uruguay’s <a href="https://sni.org.uy/">Sistema Nacional de Investigadores</a>. My appointment is for a three-year term at the <em>Iniciación</em> level. The associate category recognizes Uruguayan researchers who, like me, are based abroad.</p>
 <p>Administered by Uruguay’s national research and innovation agency, the SNI recognizes research across disciplines. Researchers’ work is periodically evaluated by their peers. By including scholars working in Uruguay and abroad, the system helps sustain a national scientific community across borders.</p>
-<p class="cl-award-material"><a class="cl-award-paper content-material" href="https://exportcvuy.anii.org.uy/cvsni/?urlId=191ab16e530ea44ba1f79a3d68e2aa0803cd1660fee818d8f4fa114427289f6dffc0311fbd81df8b61aa08c07502e21f26f1f7b0c8986627bea7a4e4b77e0233&amp;formato=html&amp;convocatoria=21" hreflang="es">View my CVUy (Spanish)</a>
+<p class="cl-award-material"><a class="cl-award-paper content-material" href="https://exportcvuy.anii.org.uy/cvsni/?urlId=191ab16e530ea44ba1f79a3d68e2aa0803cd1660fee818d8f4fa114427289f6dffc0311fbd81df8b61aa08c07502e21f26f1f7b0c8986627bea7a4e4b77e0233&amp;formato=html&amp;convocatoria=21" hreflang="es">View my CVUy</a>
 </p>
 </div>
 </details>

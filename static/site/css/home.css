@@ -10,7 +10,7 @@
 .profile-band a { color: var(--accent); }
 .profile-band a:focus-visible { outline-color: currentColor; }
 .portrait-block .vgr-profile-links .profile-cvuy { flex: 0 0 auto; }
-.profile-cvuy a { gap: .12rem; padding-inline: .2rem; font-size: .9rem; }
+.profile-cvuy a { padding-inline: .2rem; font-size: .9rem; }
 .profile-band + .home-sections > section:first-child { border-top: 0; }
 
 .home-awards { container: featured-awards / inline-size; }

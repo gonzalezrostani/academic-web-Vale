@@ -15,8 +15,8 @@ layout: academic-site
 <li><a href="https://www.linkedin.com/in/valentina-gonz%C3%A1lez-rostani-35510371/" title="LinkedIn"><span aria-hidden="true" class="vgr-profile-glyph vgr-profile-brands"></span><span class="vgr-profile-label">LinkedIn</span></a></li>
 <li><a href="https://github.com/gonzalezrostani" title="GitHub"><span aria-hidden="true" class="vgr-profile-glyph vgr-profile-brands"></span><span class="vgr-profile-label">GitHub</span></a></li>
 <li><a href="https://scholar.google.com/citations?user=zR40PGgAAAAJ&amp;hl=en" title="Google Scholar"><span aria-hidden="true" class="vgr-profile-glyph vgr-profile-academic"></span><span class="vgr-profile-label">Google Scholar</span></a></li>
+<li class="profile-cvuy"><a href="https://exportcvuy.anii.org.uy/cvsni/?urlId=191ab16e530ea44ba1f79a3d68e2aa0803cd1660fee818d8f4fa114427289f6dffc0311fbd81df8b61aa08c07502e21f26f1f7b0c8986627bea7a4e4b77e0233&amp;formato=html&amp;convocatoria=21" lang="es" hreflang="es" title="CVUy"><strong>CVUy</strong></a></li>
 <li><a href="/img/Papers/CV_GonzalezRostani.pdf" title="CV"><span aria-hidden="true" class="vgr-profile-glyph vgr-profile-academic"></span><span class="vgr-profile-label">CV</span></a></li>
-<li class="profile-cvuy"><a href="https://exportcvuy.anii.org.uy/cvsni/?urlId=191ab16e530ea44ba1f79a3d68e2aa0803cd1660fee818d8f4fa114427289f6dffc0311fbd81df8b61aa08c07502e21f26f1f7b0c8986627bea7a4e4b77e0233&amp;formato=html&amp;convocatoria=21" lang="es" hreflang="es" title="CVUy (español)"><strong>CVUy</strong><small>español</small></a></li>
 </ul>
 </div>
 <div class="profile-intro">
