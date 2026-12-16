@@ -455,24 +455,24 @@ layout: academic-site
 <section aria-labelledby="heading-review" class="rp-group" id="research-review">
 <h2 id="heading-review">Papers under review <small data-rp-group-total="">7</small>
 </h2>
-<article aria-labelledby="title-navigating-uncertainty" class="rp-paper" data-status="Revise &amp; resubmit" data-topics="ai representation" id="paper-navigating-uncertainty">
+<article aria-labelledby="title-populist-narratives" class="rp-paper" data-status="Revise &amp; resubmit" data-topics="methods representation" id="paper-populist-narratives">
 <details class="rp-paper-panel vgr-disclosure vgr-title-disclosure">
-<summary aria-label="Publication details for Working with Technology, Worrying about Work: Job Insecurity and Political Attitudes">
-<h3 id="title-navigating-uncertainty">Working with Technology, Worrying about Work: Job Insecurity and Political Attitudes</h3>
+<summary aria-label="Publication details for Which Populism, Where? Measuring Narrative Strategy at the Sentence Level">
+<h3 id="title-populist-narratives">Which Populism, Where? Measuring Narrative Strategy at the Sentence Level</h3>
 <span class="rp-citation" role="paragraph">
-<span>With Tobias Tober</span>
-<span><em>Political Science Research and Methods</em></span>
+<span>With Bree Bang-Jensen and Michael Colaresi</span>
+<span><em>American Political Science Review</em></span>
 <span>Revise &amp; resubmit</span></span><span aria-hidden="true" class="rp-plus vgr-disclosure-mark"></span>
 </summary>
 <div class="rp-paper-extra">
 <div class="rp-materials">
-<a class="content-material" href="/img/Papers/Subjective_Techrisk.pdf">Manuscript</a>
+<a class="content-material" href="/img/Papers/Measuring_Populism.pdf">Manuscript</a>
 </div>
-<p aria-label="Research areas" class="rp-topics"><span aria-hidden="true" class="label-icon">🤖</span> AI &amp; work · <span aria-hidden="true" class="label-icon">🌍</span> Economic change &amp; representation</p>
-<section class="rp-abstract" id="abstract-navigating-uncertainty">
+<p aria-label="Research areas" class="rp-topics"><span aria-hidden="true" class="label-icon">💬</span> Methods &amp; political narratives · <span aria-hidden="true" class="label-icon">🌍</span> Economic change &amp; representation</p>
+<section class="rp-abstract" id="abstract-populist-narratives">
 <h4>Abstract</h4>
 <div>
-<p>How do individuals perceive technological risk, particularly job insecurity, in the era of AI-driven change? This paper explores how people navigate the uncertainty created by the pace of technology and experts' unclear predictions about its impact on jobs. We focus on three perceptions: techno-optimists, techno-pessimists, and those exposed to rapid technological change, examining their demographic characteristics and implications for political coalition-building. Using data from three original surveys, including open-ended responses, we show that personal and vicarious experiences shape these perceptions, with exposed workers occupying a middle ground between optimism and pessimism. Contrary to the view that high-skilled workers are less vulnerable, we find that perceived employment risks rise with the use of complex technologies like programming languages. Exposed workers and pessimists share political traits, such as support for illiberal policies, while optimists lean toward liberal policies. These results deepen our understanding of how technological risk perceptions influence politics.</p>
+<p>The rise of populism across democracies is one of the greatest challenges to the existing world order since World War II. Yet, we only have very limited tools to measure populism within and across countries. Existing approaches rely on human coding, expert surveys, or dictionary-based analysis and suffer from high costs, low comparability, or low validity. We offer a middle-ground strategy between expensive qualitative reading and coarse machine coding. We extend PULSAR to identify sentences/paragraphs carrying populist narratives by parsing “us” versus “them” frames, who is protecting/threatening “the people,” and other common aspects of political speech. We illustrate the approach with US presidential campaign speeches.</p>
 </div>
 </section>
 </div>
@@ -501,24 +501,49 @@ layout: academic-site
 </div>
 </details>
 </article>
-<article aria-labelledby="title-populist-narratives" class="rp-paper" data-status="Revise &amp; resubmit" data-topics="methods representation" id="paper-populist-narratives">
+<article aria-labelledby="title-machines-manage" class="rp-paper" data-status="Revise &amp; resubmit" data-topics="ai representation" id="paper-machines-manage">
 <details class="rp-paper-panel vgr-disclosure vgr-title-disclosure">
-<summary aria-label="Publication details for Which Populism, Where? Measuring Narrative Strategy at the Sentence Level">
-<h3 id="title-populist-narratives">Which Populism, Where? Measuring Narrative Strategy at the Sentence Level</h3>
+<summary aria-label="Publication details for When Machines Manage: Workers' Demands and Trade Union Responses to AI">
+<h3 id="title-machines-manage">When Machines Manage: Workers' Demands and Trade Union Responses to AI</h3>
 <span class="rp-citation" role="paragraph">
-<span>With Bree Bang-Jensen and Michael Colaresi</span>
-<span><em>American Political Science Review</em></span>
+<span>With Paolo Agnolin</span>
+<span><em>Comparative Political Studies</em></span>
 <span>Revise &amp; resubmit</span></span><span aria-hidden="true" class="rp-plus vgr-disclosure-mark"></span>
 </summary>
 <div class="rp-paper-extra">
 <div class="rp-materials">
-<a class="content-material" href="/img/Papers/Measuring_Populism.pdf">Manuscript</a>
+<a class="content-material" href="/img/Papers/Agnolin_GonzalezRostani.pdf">Manuscript</a>
 </div>
-<p aria-label="Research areas" class="rp-topics"><span aria-hidden="true" class="label-icon">💬</span> Methods &amp; political narratives · <span aria-hidden="true" class="label-icon">🌍</span> Economic change &amp; representation</p>
-<section class="rp-abstract" id="abstract-populist-narratives">
+<p aria-label="Research areas" class="rp-topics"><span aria-hidden="true" class="label-icon">🤖</span> AI &amp; work · <span aria-hidden="true" class="label-icon">🌍</span> Economic change &amp; representation</p>
+<section class="rp-abstract" id="abstract-machines-manage">
 <h4>Abstract</h4>
 <div>
-<p>The rise of populism across democracies is one of the greatest challenges to the existing world order since World War II. Yet, we only have very limited tools to measure populism within and across countries. Existing approaches rely on human coding, expert surveys, or dictionary-based analysis and suffer from high costs, low comparability, or low validity. We offer a middle-ground strategy between expensive qualitative reading and coarse machine coding. We extend PULSAR to identify sentences/paragraphs carrying populist narratives by parsing “us” versus “them” frames, who is protecting/threatening “the people,” and other common aspects of political speech. We illustrate the approach with US presidential campaign speeches.</p>
+<p>AI and other digital technologies are reshaping work, yet their effects on labor-market institutions are still not well understood. Research on technology and unions has focused largely on robots, leaving open how newer digital tools influence worker organizing and collective bargaining. We argue that technology matters not only because it can replace labor, but because it changes how work is organized. We distinguish among displacement, augmentation, and monitoring technologies, and show that each type affects workplace interaction, job stability, and managerial control in different ways. These changes, in turn, shape both workers demand for collective protection and their ability to organize. They also create different bargaining priorities, including training, shared implementation, limits on surveillance, and job security. We test these ideas with a two-level design. First, using European Social Survey data from 15 countries between 2012 and 2024, we match occupations to emerging technologies and assess links to union membership, working conditions and political attitudes. Second, we analyze over 40,000 Canadian collective agreements from 1993 to 2025 with text analysis and an LLM-based AI exposure measure. Results show varied effects: some technologies raise unionization, while others weaken it and worsen worker outcomes significantly for many employees.</p>
+<p class="vgr-source"><a href="/img/Papers/Agnolin_GonzalezRostani.pdf">Abstract source</a>
+</p>
+</div>
+</section>
+</div>
+</details>
+</article>
+<article aria-labelledby="title-navigating-uncertainty" class="rp-paper" data-status="Revise &amp; resubmit" data-topics="ai representation" id="paper-navigating-uncertainty">
+<details class="rp-paper-panel vgr-disclosure vgr-title-disclosure">
+<summary aria-label="Publication details for Working with Technology, Worrying about Work: Job Insecurity and Political Attitudes">
+<h3 id="title-navigating-uncertainty">Working with Technology, Worrying about Work: Job Insecurity and Political Attitudes</h3>
+<span class="rp-citation" role="paragraph">
+<span>With Tobias Tober</span>
+<span><em>Political Science Research and Methods</em></span>
+<span>Revise &amp; resubmit</span></span><span aria-hidden="true" class="rp-plus vgr-disclosure-mark"></span>
+</summary>
+<div class="rp-paper-extra">
+<div class="rp-materials">
+<a class="content-material" href="/img/Papers/Subjective_Techrisk.pdf">Manuscript</a>
+</div>
+<p aria-label="Research areas" class="rp-topics"><span aria-hidden="true" class="label-icon">🤖</span> AI &amp; work · <span aria-hidden="true" class="label-icon">🌍</span> Economic change &amp; representation</p>
+<section class="rp-abstract" id="abstract-navigating-uncertainty">
+<h4>Abstract</h4>
+<div>
+<p>How do individuals perceive technological risk, particularly job insecurity, in the era of AI-driven change? This paper explores how people navigate the uncertainty created by the pace of technology and experts' unclear predictions about its impact on jobs. We focus on three perceptions: techno-optimists, techno-pessimists, and those exposed to rapid technological change, examining their demographic characteristics and implications for political coalition-building. Using data from three original surveys, including open-ended responses, we show that personal and vicarious experiences shape these perceptions, with exposed workers occupying a middle ground between optimism and pessimism. Contrary to the view that high-skilled workers are less vulnerable, we find that perceived employment risks rise with the use of complex technologies like programming languages. Exposed workers and pessimists share political traits, such as support for illiberal policies, while optimists lean toward liberal policies. These results deepen our understanding of how technological risk perceptions influence politics.</p>
 </div>
 </section>
 </div>
@@ -542,30 +567,6 @@ layout: academic-site
 <div>
 <p>Automation is typically studied as a domestic labor-market shock in advanced economies. This essay argues that, for much of the Global South, it is better understood as a cross-border reorganization of production. Firms deciding where and how to produce compare not only labor and machines within a country, but also offshore labor, migrant labor, and capital-intensive production across jurisdictions. When robotics and AI shift those comparisons in the North, they also reshape trade, reshoring, and political adjustment in economies that have adopted relatively little automation themselves. I call this exposure external automation. The essay makes four claims: foreign automation often matters more than domestic adoption in labor-abundant economies; scholarship on trade and automation still tends to separate technology from trade; adjustment in the South is likely to appear through deindustrialization and weaker labor voice; and automation can widen North-South inequality by concentrating rents, productive capacity, and strategic control in the North.</p>
 <p class="vgr-source"><a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6583578">Abstract source</a>
-</p>
-</div>
-</section>
-</div>
-</details>
-</article>
-<article aria-labelledby="title-machines-manage" class="rp-paper" data-status="Under review" data-topics="ai representation" id="paper-machines-manage">
-<details class="rp-paper-panel vgr-disclosure vgr-title-disclosure">
-<summary aria-label="Publication details for When Machines Manage: Workers' Demands and Trade Union Responses to AI">
-<h3 id="title-machines-manage">When Machines Manage: Workers' Demands and Trade Union Responses to AI</h3>
-<span class="rp-citation" role="paragraph">
-<span>With Paolo Agnolin</span>
-<span>Under review</span></span><span aria-hidden="true" class="rp-plus vgr-disclosure-mark"></span>
-</summary>
-<div class="rp-paper-extra">
-<div class="rp-materials">
-<a class="content-material" href="/img/Papers/Agnolin_GonzalezRostani.pdf">Manuscript</a>
-</div>
-<p aria-label="Research areas" class="rp-topics"><span aria-hidden="true" class="label-icon">🤖</span> AI &amp; work · <span aria-hidden="true" class="label-icon">🌍</span> Economic change &amp; representation</p>
-<section class="rp-abstract" id="abstract-machines-manage">
-<h4>Abstract</h4>
-<div>
-<p>AI and other digital technologies are reshaping work, yet their effects on labor-market institutions are still not well understood. Research on technology and unions has focused largely on robots, leaving open how newer digital tools influence worker organizing and collective bargaining. We argue that technology matters not only because it can replace labor, but because it changes how work is organized. We distinguish among displacement, augmentation, and monitoring technologies, and show that each type affects workplace interaction, job stability, and managerial control in different ways. These changes, in turn, shape both workers demand for collective protection and their ability to organize. They also create different bargaining priorities, including training, shared implementation, limits on surveillance, and job security. We test these ideas with a two-level design. First, using European Social Survey data from 15 countries between 2012 and 2024, we match occupations to emerging technologies and assess links to union membership, working conditions and political attitudes. Second, we analyze over 40,000 Canadian collective agreements from 1993 to 2025 with text analysis and an LLM-based AI exposure measure. Results show varied effects: some technologies raise unionization, while others weaken it and worsen worker outcomes significantly for many employees.</p>
-<p class="vgr-source"><a href="/img/Papers/Agnolin_GonzalezRostani.pdf">Abstract source</a>
 </p>
 </div>
 </section>
