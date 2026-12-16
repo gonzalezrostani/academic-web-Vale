@@ -410,9 +410,10 @@ subtitle = ""
 <div class="vgr-paper-body">
 <div class="vgr-paper-top">
 <h4 id="title-populist-narratives"><a href="https://gonzalez-rostani.com/img/Papers/Measuring_Populism.pdf">Which Populism, Where? Measuring Narrative Strategy at the Sentence Level</a></h4>
-<span class="vgr-badge vgr-badge-review">Under review</span>
+<span class="vgr-badge vgr-badge-review">Revise &amp; resubmit</span>
 </div>
 <p class="vgr-authors">With Bree Bang-Jensen and Michael Colaresi</p>
+<p class="vgr-meta"><strong><em>American Political Science Review</em></strong></p>
 <div class="vgr-tags"><span>💬 Narratives &amp; methods</span><span>🌍 Economic change &amp; representation</span></div>
 <div class="vgr-actions"><a href="https://gonzalez-rostani.com/img/Papers/Measuring_Populism.pdf">Manuscript</a><button type="button" class="vgr-disclosure-toggle" data-disclosure="abstract-populist-narratives" aria-controls="abstract-populist-narratives" aria-expanded="false" hidden>Abstract</button></div>
 <details class="vgr-abstract" id="abstract-populist-narratives"><summary>Abstract</summary><div><p>The rise of populism across democracies is one of the greatest challenges to the existing world order since World War II. Yet, we only have very limited tools to measure populism within and across countries. Existing approaches rely on human coding, expert surveys, or dictionary-based analysis and suffer from high costs, low comparability, or low validity. We offer a middle-ground strategy between expensive qualitative reading and coarse machine coding. We extend PULSAR to identify sentences/paragraphs carrying populist narratives by parsing “us” versus “them” frames, who is protecting/threatening “the people,” and other common aspects of political speech. We illustrate the approach with US presidential campaign speeches.</p></div></details>
