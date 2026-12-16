@@ -478,14 +478,14 @@ layout: academic-site
 </div>
 </details>
 </article>
-<article aria-labelledby="title-tracing-ai" class="rp-paper" data-status="Reject &amp; resubmit" data-topics="methods ai" id="paper-tracing-ai">
+<article aria-labelledby="title-tracing-ai" class="rp-paper" data-status="Revise &amp; resubmit" data-topics="methods ai" id="paper-tracing-ai">
 <details class="rp-paper-panel vgr-disclosure vgr-title-disclosure">
 <summary aria-label="Publication details for Measuring Response Authorship in Surveys: An Embedded Experiment to Trace AI Assistance and AI Agents">
 <h3 id="title-tracing-ai">Measuring Response Authorship in Surveys: An Embedded Experiment to Trace AI Assistance and AI Agents</h3>
 <span class="rp-citation" role="paragraph">
 <span>With Shir Raviv</span>
 <span><em>Political Analysis</em></span>
-<span>Reject &amp; resubmit</span></span><span aria-hidden="true" class="rp-plus vgr-disclosure-mark"></span>
+<span>Revise &amp; resubmit</span></span><span aria-hidden="true" class="rp-plus vgr-disclosure-mark"></span>
 </summary>
 <div class="rp-paper-extra">
 <div class="rp-materials">
@@ -507,7 +507,7 @@ layout: academic-site
 <h3 id="title-populist-narratives">Which Populism, Where? Measuring Narrative Strategy at the Sentence Level</h3>
 <span class="rp-citation" role="paragraph">
 <span>With Bree Bang-Jensen and Michael Colaresi</span>
-<span><strong><em>American Political Science Review</em></strong></span>
+<span><em>American Political Science Review</em></span>
 <span>Revise &amp; resubmit</span></span><span aria-hidden="true" class="rp-plus vgr-disclosure-mark"></span>
 </summary>
 <div class="rp-paper-extra">
